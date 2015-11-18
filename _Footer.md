@@ -1,1 +1,2 @@
-Today's class seems long. Stay awake
+
+Aim for the stars.**1. **
